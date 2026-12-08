@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,customer_name,customer_city,product_id,product_name,category,store_id,store_name,quantity,unit_price
+2004,2026-02-03,1,Arun,Coimbatore,102,Mouse,Electronics,11,Central,1,500
+2005,2026-02-10,4,Divya,Salem,104,Pen,Stationery,12,Marina,-3,10
+2006,2026-02-15,,Meena,Madurai,101,Laptop,Electronics,13,Fort,1,55000
+2007,2026-03-01,2,Priya,Chennai,103,Notebook,Stationery,12,Marina,10,60

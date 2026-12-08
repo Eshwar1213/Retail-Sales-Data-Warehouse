@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,customer_name,customer_city,product_id,product_name,category,store_id,store_name,quantity,unit_price
+2001,2026-01-05,1,Arun,Salem,101,Laptop,Electronics,11,Central,1,55000
+2002,2026-01-08,2,Priya, chennai ,102,Mouse,Electronics,12,Marina,2,500
+2003,2026-01-12,3,Karthik,Erode,103,Notebook,Stationery,11,Central,5,60
+2003,2026-01-12,3,Karthik,Erode,103,Notebook,Stationery,11,Central,5,60
