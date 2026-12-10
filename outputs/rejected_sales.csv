@@ -1,0 +1,3 @@
+order_id,order_date,customer_id,customer_name,customer_city,product_id,product_name,category,store_id,store_name,quantity,unit_price,reject_reason
+2005,2026-02-10,4,Divya,Salem,104,Pen,Stationery,12,Marina,-3,10,"Quantity is zero or negative"
+2006,2026-02-15,,Meena,Madurai,101,Laptop,Electronics,13,Fort,1,55000,"Missing Customer id"
