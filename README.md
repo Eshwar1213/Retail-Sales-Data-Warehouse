@@ -56,7 +56,7 @@ retail-sales-dwh/
 │   ├── 04_dimensions.sql     load the four dimensions (SCD 1 and 2)
 │   ├── 05_fact.sql           load fact_sales
 │   └── 06_reports.sql        report queries
-├── output/                   result screenshots
+├── output/                   result tables
 └── README.md
 ```
 
